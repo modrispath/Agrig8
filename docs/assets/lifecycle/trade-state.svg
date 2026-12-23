@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Amana trade states</title>
+  <desc id="desc">Created moves to Funded when the buyer deposits, or to Cancelled before funding. Funded moves to Completed on confirmed delivery, to Delivered while staged tranches remain, to Disputed if the buyer disputes, or to Cancelled after expiry. Disputed moves to Resolved when a mediator rules, then to Completed or Cancelled.</desc>
+  <style>
+    text { font-family: sans-serif; font-size: 15px; fill: #1a1a1a; }
+    .state { font-weight: bold; font-size: 17px; }
+    .box { fill: #eef4ea; stroke: #4a7c3a; stroke-width: 1.5; }
+    .end { fill: #e8e8e8; stroke: #555; stroke-width: 1.5; }
+    .warn { fill: #fdf0e6; stroke: #b3541e; stroke-width: 1.5; }
+    .edge { stroke: #333; stroke-width: 1.5; fill: none; marker-end: url(#arrow); }
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#333"/>
+    </marker>
+  </defs>
+  <g text-anchor="middle">
+    <rect class="box" x="40" y="60" width="150" height="50" rx="25"/><text class="state" x="115" y="91">Created</text>
+    <rect class="box" x="300" y="60" width="150" height="50" rx="25"/><text class="state" x="375" y="91">Funded</text>
+    <rect class="box" x="560" y="60" width="150" height="50" rx="25"/><text class="state" x="635" y="91">Delivered</text>
+    <rect class="end" x="790" y="60" width="150" height="50" rx="25"/><text class="state" x="865" y="91">Completed</text>
+    <rect class="warn" x="300" y="260" width="150" height="50" rx="25"/><text class="state" x="375" y="291">Disputed</text>
+    <rect class="warn" x="560" y="260" width="150" height="50" rx="25"/><text class="state" x="635" y="291">Resolved</text>
+    <rect class="end" x="40" y="400" width="150" height="50" rx="25"/><text class="state" x="115" y="431">Cancelled</text>
+  </g>
+  <g>
+    <path class="edge" d="M190 85 L292 85"/>
+    <text x="196" y="75">buyer deposits</text>
+    <path class="edge" d="M450 85 L552 85"/>
+    <text x="452" y="75">delivery confirmed</text>
+    <path class="edge" d="M710 85 L782 85"/>
+    <text x="700" y="50">final tranche released</text>
+    <path class="edge" d="M375 110 L375 252"/>
+    <text x="385" y="185">buyer disputes</text>
+    <path class="edge" d="M450 285 L552 285"/>
+    <text x="452" y="275">mediator rules</text>
+    <path class="edge" d="M635 260 C635 180 760 150 840 118"/>
+    <text x="700" y="200">payout</text>
+    <path class="edge" d="M115 110 L115 392"/>
+    <text x="125" y="255">cancelled before funding</text>
+    <path class="edge" d="M330 110 C240 220 190 320 160 392"/>
+    <text x="150" y="330">cancelled after expiry</text>
+    <path class="edge" d="M580 310 C420 430 280 445 198 435"/>
+    <text x="330" y="465">resolved to cancellation</text>
+    <text x="40" y="505">Delivered applies to staged trades between tranche releases; single-release trades go Funded to Completed.</text>
+  </g>
+</svg>

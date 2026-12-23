@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How an Amana trade works — one-page guide for cooperatives</title>
+<style>
+  @page { size: A4; margin: 12mm; }
+  body { font-family: sans-serif; font-size: 11pt; line-height: 1.35; margin: 0; color: #1a1a1a; }
+  h1 { font-size: 16pt; margin: 0 0 4pt; }
+  h2 { font-size: 12pt; margin: 10pt 0 3pt; }
+  p { margin: 0 0 5pt; }
+  ol, ul { margin: 0 0 5pt; padding-left: 16pt; }
+  li { margin-bottom: 3pt; }
+  .key { border: 1.5pt solid #4a7c3a; border-radius: 6pt; padding: 6pt 9pt; background: #eef4ea; }
+  .cols { display: flex; gap: 14pt; }
+  .cols > div { flex: 1; }
+  .states { font-weight: bold; }
+  footer { margin-top: 8pt; font-size: 9pt; color: #444; }
+  @media print { body { font-size: 10.5pt; } }
+</style>
+</head>
+<body>
+<h1>How an Amana trade works</h1>
+<p class="key"><strong>The key idea:</strong> the buyer's money is locked in
+escrow before the goods travel, and it only moves when delivery is confirmed
+or a dispute is settled. Neither side has to "send first" and hope.</p>
+
+<h2>The trade, step by step</h2>
+<ol>
+  <li><strong>Agree the deal.</strong> Seller lists produce, buyer starts a
+  trade. Together you agree the <em>loss ratio</em> — how a loss would be
+  shared (for example buyer 60% / seller 40%). It cannot be changed later
+  for that trade.</li>
+  <li><strong>Money is locked.</strong> The buyer deposits into escrow
+  (held as cNGN). The seller cannot take it early; the buyer cannot quietly
+  take it back. Safe to dispatch.</li>
+  <li><strong>Dispatch with evidence.</strong> The seller shares the
+  driver's name, phone number, and vehicle manifest. On arrival the buyer
+  records proof of delivery (such as a video), or records loss/damage with
+  the driver's affirmation.</li>
+  <li><strong>Staged payment, if agreed.</strong> A trade can pay in
+  <em>tranches</em> (for example 50% on delivery, 50% after inspection).
+  Tranches always add up to exactly the trade amount.</li>
+  <li><strong>If something goes wrong:</strong> the buyer raises a dispute.
+  A mediator reviews the manifest and evidence and rules what share the
+  seller earned. A mediator <strong>cannot</strong> change your loss ratio.
+  Large disputes may need several mediators to agree (a quorum).</li>
+  <li><strong>Partial loss is shared as agreed.</strong> Example: trade
+  worth 10,000, loss ratio 60/40, mediator rules the seller earned 70%.
+  The 3,000 loss is shared 60/40, so the buyer is refunded 1,200 and the
+  seller is paid 8,800 before fees.</li>
+  <li><strong>Payout.</strong> The flat 1% platform fee comes from the
+  seller's portion only — never from a buyer's refund. In the example:
+  seller 8,712, buyer 1,200, platform 88. Total: exactly 10,000.</li>
+</ol>
+
+<div class="cols">
+  <div>
+    <h2>States you will see</h2>
+    <p class="states">Created &rarr; Funded &rarr; Completed</p>
+    <ul>
+      <li><strong>Created:</strong> deal agreed, no money moved.</li>
+      <li><strong>Funded:</strong> money locked in escrow.</li>
+      <li><strong>Delivered:</strong> staged trade, tranches remain.</li>
+      <li><strong>Disputed / Resolved:</strong> under mediator review, then ruled.</li>
+      <li><strong>Completed:</strong> paid out and closed.</li>
+      <li><strong>Cancelled:</strong> ended before funding or after expiry;
+      escrow returns to the buyer.</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Words to know</h2>
+    <ul>
+      <li><strong>Escrow:</strong> money locked by a neutral contract until
+      conditions are met.</li>
+      <li><strong>Tranche:</strong> one part of a staged payment.</li>
+      <li><strong>Manifest:</strong> dispatch record — goods, vehicle, driver.</li>
+      <li><strong>Mediator quorum:</strong> several mediators must agree on
+      large disputes.</li>
+      <li><strong>Loss ratio:</strong> your pre-agreed split of any loss.</li>
+      <li><strong>Trust score:</strong> reputation 0–100; completed trades
+      raise it, disputes lower it. New accounts start at 50.</li>
+    </ul>
+  </div>
+</div>
+
+<footer>Full guide: docs/cooperative-trade-lifecycle.md in the Agrig8
+repository. Print this page (or save as PDF) for cooperative meetings.</footer>
+</body>
+</html>

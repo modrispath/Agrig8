@@ -195,6 +195,8 @@ For the protected branch (`main`), set these required status checks:
    - **Dispute:** Buyer uploads a video of loss/damage with driver affirmation. A mediator reviews the evidence.
 5. **Settlement:** Based on the outcome, funds are distributed (either 100% to one party or split via the `Loss_Ratio`).
 
+Cooperatives joining the pilot can read the same flow in plain language in the [cooperative trade lifecycle explainer](./docs/cooperative-trade-lifecycle.md).
+
 ---
 
 ## 🗺 Roadmap

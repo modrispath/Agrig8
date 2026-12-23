@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-labelledby="title desc">
+  <title id="title">Amana trade sequence</title>
+  <desc id="desc">Seller lists goods, buyer creates the trade and deposits into escrow, seller dispatches with a manifest, buyer confirms delivery or raises a dispute, a mediator settles any dispute, and the escrow contract pays out.</desc>
+  <style>
+    text { font-family: sans-serif; font-size: 15px; fill: #1a1a1a; }
+    .head { font-weight: bold; font-size: 16px; }
+    .box { fill: #eef4ea; stroke: #4a7c3a; stroke-width: 1.5; rx: 8; }
+    .life { stroke: #999; stroke-dasharray: 4 4; }
+    .msg { stroke: #333; stroke-width: 1.5; marker-end: url(#arrow); }
+    .alt { stroke: #b3541e; }
+  </style>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#333"/>
+    </marker>
+  </defs>
+  <!-- participants -->
+  <g text-anchor="middle">
+    <rect class="box" x="40" y="20" width="140" height="40"/><text class="head" x="110" y="45">Seller</text>
+    <rect class="box" x="260" y="20" width="140" height="40"/><text class="head" x="330" y="45">Buyer</text>
+    <rect class="box" x="480" y="20" width="160" height="40"/><text class="head" x="560" y="45">Escrow contract</text>
+    <rect class="box" x="730" y="20" width="160" height="40"/><text class="head" x="810" y="45">Mediator</text>
+  </g>
+  <line class="life" x1="110" y1="60" x2="110" y2="610"/>
+  <line class="life" x1="330" y1="60" x2="330" y2="610"/>
+  <line class="life" x1="560" y1="60" x2="560" y2="610"/>
+  <line class="life" x1="810" y1="60" x2="810" y2="610"/>
+  <!-- messages -->
+  <g>
+    <line class="msg" x1="110" y1="100" x2="322" y2="100"/>
+    <text x="120" y="92">1. Lists produce; loss ratio agreed</text>
+    <line class="msg" x1="330" y1="150" x2="552" y2="150"/>
+    <text x="340" y="142">2. Creates trade, deposits funds (locked as cNGN)</text>
+    <line class="msg" x1="110" y1="200" x2="322" y2="200"/>
+    <text x="120" y="192">3. Dispatches goods; shares driver + vehicle manifest</text>
+    <line class="msg" x1="330" y1="250" x2="552" y2="250"/>
+    <text x="340" y="242">4a. Confirms delivery (proof-of-delivery video)</text>
+    <line class="msg" x1="560" y1="300" x2="118" y2="300"/>
+    <text x="120" y="292">5a. Releases tranche(s) to seller, minus 1% fee</text>
+    <line class="msg alt" x1="330" y1="360" x2="802" y2="360"/>
+    <text x="340" y="352">4b. Or disputes: loss/damage video + driver affirmation</text>
+    <line class="msg alt" x1="810" y1="410" x2="568" y2="410"/>
+    <text x="470" y="402">5b. Mediator (or quorum) rules seller's earned share</text>
+    <line class="msg" x1="560" y1="460" x2="118" y2="460"/>
+    <text x="120" y="452">6. Pays seller's share (minus fee on seller portion only)</text>
+    <line class="msg" x1="560" y1="510" x2="338" y2="510"/>
+    <text x="340" y="502">7. Refunds buyer's share per pre-agreed loss ratio</text>
+    <text x="110" y="570">Funds stay locked in escrow between steps 2 and payout.</text>
+    <text x="110" y="595">A mediator rules on the earned share but cannot change the loss ratio.</text>
+  </g>
+</svg>
